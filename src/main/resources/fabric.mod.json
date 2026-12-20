@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "nullmod",
+  "version": "${version}",
+  "name": "NullMod",
+  "description": "Null army, Totem of Null and a U-key menu.",
+  "authors": ["you"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.nullmod.NullMod"],
+    "client": ["dev.nullmod.client.NullModClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
